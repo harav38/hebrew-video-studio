@@ -15,7 +15,7 @@ description: "הצינור המשותף של מערכת עריכת הוידאו 
 1. **סרטון יומי קצר** (`hebrew-video-studio:daily-clip-edit`): סרטון קצר של הדובר שנערך אוטומטית או בסשן.
 2. **רילס** (`hebrew-video-studio:reel-maker`).
 3. **רילסים מהקלטה ארוכה** (`hebrew-video-studio:lecture-highlights`): נאום, ראיון, פודקאסט, שיעור, תוכנית רדיו.
-4. **סיכום אירוע** (`hebrew-video-studio:event-recap-org`, מעל הסקיל `event-recap-video`, שנמסר בנפרד ואינו כלול בפלאגין).
+4. **סיכום אירוע** (`hebrew-video-studio:event-recap-org`, מעל הסקיל הכללי `hebrew-video-studio:event-recap-video`).
 5. **יום צילום** (`hebrew-video-studio:shoot-day-reel`): שתי מצלמות.
 
 ## לפני הפקה: בוחרים שפה חזותית

@@ -355,7 +355,7 @@ function Stage-4 {
     Run $vpy @('-m', 'pip', 'install', '-r', (Join-Path $repo 'requirements.txt'))
     $cuda = (& $vpy -c "import torch;print(torch.cuda.is_available())")
     if ("$cuda".Trim() -eq 'True') { Ok 'סביבת הסרת הכתוביות רואה את כרטיס המסך' } else { Fail "torch.cuda.is_available() החזיר $cuda בסביבת vsr" }
-    Warn 'קובץ ההגדרות של הכלי (config\config.json) נכתב רק מפייתון, לא מ-PowerShell (מוקש BOM). הסקיל video-subtitle-remover נמסר בנפרד.'
+    Warn 'קובץ ההגדרות של הכלי (config\config.json) נכתב רק מפייתון, לא מ-PowerShell (מוקש BOM). ראו הסקיל hebrew-video-studio:video-subtitle-remover.'
     Set-StageDone 4 'הסרת כתוביות'
 }
 

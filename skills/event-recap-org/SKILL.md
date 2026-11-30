@@ -5,9 +5,9 @@ description: "סרטון סיכום אירוע של ארגון - כדקה, מכ�
 
 # סרטון סיכום אירוע (גרסת הארגון)
 
-**תלות שלא כלולה בפלאגין:** הסקיל הבסיסי `event-recap-video` (תבניות המונטאז' `build_collage.py` ו-`build_video.py`) אינו חלק מהריפו הציבורי ונמסר בנפרד. בלעדיו אפשר להפיק את כרטיס הפתיחה ואת קטעי הדיבור, ואת המונטאז' בונים ישירות ב-ffmpeg לפי המתכון שלמטה.
+**הבסיס:** הסקיל `hebrew-video-studio:event-recap-video` (המתכון הכללי ותבניות המונטאז' `build_collage.py` ו-`build_video.py`). הסקיל הזה מוסיף מעליו את ההעדפות של הארגון.
 
-נשען על `event-recap-video` (המתכון והתבניות: מעברים, מיקס מוזיקה, קולאז', ניתוח קליפים) ועל `hebrew-video-studio:video-pipeline` (תמלול, כתוביות, שמע, בדיקה, מסירה). לקרוא את שניהם קודם. הסקריפטים של הצינור ב-`${CLAUDE_PLUGIN_ROOT}/skills/video-pipeline/scripts/`, והתבניות ב-`${CLAUDE_PLUGIN_ROOT}/skills/event-recap-video/templates/`.
+נשען על `hebrew-video-studio:event-recap-video` (המתכון והתבניות: מעברים, מיקס מוזיקה, קולאז', ניתוח קליפים) ועל `hebrew-video-studio:video-pipeline` (תמלול, כתוביות, שמע, בדיקה, מסירה). לקרוא את שניהם קודם. הסקריפטים של הצינור ב-`${CLAUDE_PLUGIN_ROOT}/skills/video-pipeline/scripts/`, והתבניות ב-`${CLAUDE_PLUGIN_ROOT}/skills/event-recap-video/templates/`.
 
 הערכים תלויי-המקום ב-`%USERPROFILE%\.claude\video-config\config.json`: תיקיית הפורמט ב-`drive_folders.events`, המוזיקה ב-`drive_folders.music`, שם הדובר ב-`site.speaker_name`. אם קיים `MASTER.md` בתיקיית `2-דוגמאות`, הוא גובר על ברירות המחדל שכאן.
 
@@ -33,7 +33,7 @@ description: "סרטון סיכום אירוע של ארגון - כדקה, מכ�
 ## שלבים
 1. תיקיית עבודה תחת `paths.work_root`. להעתיק את תת-התיקייה של האירוע מ-`1-מקור`. לקרוא את קובץ ההנחיות (שם האירוע, תאריך, קטע דיבור חובה, יחס).
 2. `scenes.py clip.mp4` על כל קליף, ולבחור שוטים יציבים של 2 שניות ומעלה.
-3. לבצע את השלבים של `event-recap-video`: סקירת החומר, `build_collage.py`, בחירת צילומים ל-4 המערכות, `build_video.py` בלי לוגו → `montage.mp4` (בלי מוזיקה בשלב הזה).
+3. לבצע את השלבים של `hebrew-video-studio:event-recap-video`: סקירת החומר, `build_collage.py`, בחירת צילומים ל-4 המערכות, `build_video.py` בלי לוגו → `montage.mp4` (בלי מוזיקה בשלב הזה).
 4. קטעי דיבור: `transcribe.py` על כל קליף דיבור, לבחור 1-2 משפטים חזקים ושלמים (5-12 שניות), להציג את הטקסט למשתמש, ואז `cut.py` + `audio_clean.py --auto` (אולם = הד ורעש) + `align_words.py` + `captions.py --style lines` + `render.py` (בלי מוזיקה) → `speech1.mp4`.
 5. `title_card.py title.mp4 --title "<שם האירוע>" --date YYYY-MM-DD --bg <התמונה החזקה ביותר>`, ביחס של הסרטון.
 6. הרכבה: `title.mp4` → מערכה 1 → `speech1.mp4` (אחרי המערכה הראשונה, כשהצופה כבר מבין איפה הוא) → שאר המונטאז' → (`speech2.mp4` לפני הסיום, רשות) → תמונת הסיום. מחברים עם xfade 0.4. **כל החלקים באותו fps ובאותה רזולוציה לפני ה-concat.**

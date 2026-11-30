@@ -22,7 +22,7 @@ description: מרכז הידע של סטודיו הווידאו - מפת המע�
 קבצים קשורים מחוץ לסקיל:
 - התקנה ובדיקת התקנה: הסקיל `hebrew-video-studio:studio-setup` והמתקין `${CLAUDE_PLUGIN_ROOT}/install/install.ps1` (`-Stage check | status | all | <מספר>`).
 - ההסבר לכל מפתח בקובץ ההגדרות: `${CLAUDE_PLUGIN_ROOT}/install/CONFIG-KEYS.md`.
-- העבודה עצמה: `hebrew-video-studio:video-pipeline` (הצינור), וסקילי הפורמט `daily-clip-edit`, `reel-maker`, `lecture-highlights`, `event-recap-org`, `shoot-day-reel`, `series-builder`.
+- העבודה עצמה: `hebrew-video-studio:video-pipeline` (הצינור), וסקילי הפורמט `daily-clip-edit`, `reel-maker`, `lecture-highlights`, `event-recap-org` (מעל `event-recap-video`), `shoot-day-reel`, `series-builder`. כלים: `universal-downloader` (הורדות), `video-subtitle-remover` (הסרת כתוביות צרובות), `epic-video-studio` (סרטון מושן גרפיקס בשלושה מנועים חיצוניים).
 - עיצוב: `hebrew-video-studio:design-language` (השפה החזותית) ו-`hebrew-video-studio:overlay-engine` (שכבות גרפיקה).
 
 ## כללי ברזל (גם בלי לפתוח קובץ)

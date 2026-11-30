@@ -43,7 +43,7 @@
 |---|---|---|---|---|
 | **המערכת** (`%LOCALAPPDATA%\Programs\Python\Python312`, ברירת המחדל ב-PATH) | 3.12.10 | 2.14.1+cpu (בכוונה CPU) | התמלול כן (ctranslate2 דרך ספריות CUDA מ-pip). torch לא | כל סקריפטי `hebrew-video-studio:video-pipeline`, כולל האפיקים האוטומטיים |
 | **`C:\dev\pyannote-venv`** | 3.12.10 | 2.11.0+cu128 | כן | הפרדת דוברים (`diarize.py`), הפרדת קול ממוזיקה (`separate_vocals.py`, Demucs 4.1.0) |
-| **`C:\dev\vsr-venv`** | 3.10.11 (מותקן בלי PATH) | 2.5.1+cu121 | כן | הסרת כתוביות צרובות בלבד (`video-subtitle-remover`) |
+| **`C:\dev\vsr-venv`** | 3.10.11 (מותקן בלי PATH) | 2.5.1+cu121 | כן | הסרת כתוביות צרובות בלבד (הסקיל `hebrew-video-studio:video-subtitle-remover`; שלב 4 במתקין) |
 
 חבילות המפתח בפייתון המערכת, בגרסאות שעובדות יחד: faster-whisper 1.2.1, ctranslate2 4.8.3, av 19.0.1, opencv-python 5.0.0, numpy 2.5.4, pyluach 2.3, stable-ts 2.19.1, PySceneDetect 0.7.2, yt-dlp 2026.10.26, `nvidia-cublas-cu12` 12.9.2.10, `nvidia-cudnn-cu12` 9.27.0.42, python-docx, python-bidi.
 

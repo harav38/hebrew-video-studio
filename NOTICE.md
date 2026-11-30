@@ -46,6 +46,21 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
+### שלושה סקילים מתוך github.com/hiyabh/claude-video-skills
+
+| אצלנו | במקור | מה מצורף |
+|---|---|---|
+| `skills/event-recap-video/` | `skills/event-recap-video/` | `SKILL.md` וכל תשע התבניות שב-`templates/`: `build_video.py`, `build_collage.py`, `transitions.py`, `build_video_dramatic.py`, `mix_music.py`, `add_watermark.py`, `add_collage_title.py`, `analyze_clips.py`, `organize_folder.py` |
+| `skills/epic-video-studio/` | `skills/epic-video-studio/` | `SKILL.md` |
+| `skills/universal-downloader/` | `skills/universal-downloader/` | `SKILL.md`, `scripts/download.sh` |
+
+- **רישיון:** במאגר המקור אין קובץ רישיון (כך גם לפי GitHub). ה-README שלו אומר שהסקילים משותפים כפי שהם (as-is) לשימוש חופשי בקהילה שלו. הם מצורפים כאן עם קרדיט מלא, על סמך ההצהרה הזו; לא קיבלנו אישור נפרד מהמחבר. אם אתם המחבר ורוצים שינוי או הסרה, פתחו issue ונטפל מיד. רישיון ה-MIT של הריפו הזה חל על ההתאמות שלנו, ולא מחליף את הזכויות של המחבר במקור.
+- **מה נבדק:** שהקבצים קיימים במאגר המקור בנתיבים האלה. לא נעשתה השוואה שורה-שורה.
+- **מה הותאם:** הוסרו פרטים מזהים ותאריכים פנימיים, נוספה כותרת מקור בראש כל קובץ, והפניות לסקילים הותאמו לפלאגין. ב-`universal-downloader` אימות התעודות דולק כברירת מחדל, והוסרו הנחיות לעקיפת חסימות.
+- המנועים ש-`epic-video-studio` מתזמר (HyperFrames, Manim, Lottie והסקילים שלהם) אינם מצורפים.
+
+הסקיל `skills/video-subtitle-remover/` נכתב כאן. הכלי שהוא מפעיל (github.com/YaoFANGUK/video-subtitle-remover) אינו מצורף: שלב 4 במתקין משכפל אותו מהמקור. לפני שימוש מסחרי בודקים את הרישיון של הכלי ושל המודלים שלו.
+
 ## שיטות ורעיונות שמומשו בקוד שלנו
 
 כאן הקוד שלנו, והשיטה או הרעיון של אחרים. המקורות מוזכרים גם בהערות שבראש הסקריפטים.
