@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+desktop.ini
+Thumbs.db
+node_modules/
+*.bak*
+
+# local, per-organization files: never commit
+reels_config.py
+config.json
+*.local.*
+install-state.json
+install.log
+.claude-secrets/

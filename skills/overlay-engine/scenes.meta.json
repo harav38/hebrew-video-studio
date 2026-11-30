@@ -1,0 +1,12 @@
+{
+ "book-page": {"n": 1, "he": "דף מתוך ספר + פסוק מנוקד", "design": [1080, 1920], "mode": "over", "grain": 4, "caption": {"max_chars": 44}},
+ "newspaper": {"n": 2, "he": "כותרת עיתון", "design": [1080, 1920], "mode": "over", "grain": 0, "caption": {"max_chars": 40}},
+ "poster": {"n": 3, "he": "כרזה", "design": [1080, 1920], "mode": "over", "grain": 0, "caption": {"max_chars": 13, "strip_punct": true}},
+ "documentary": {"n": 4, "he": "תיעודי: שם, רשימה, כרטיס מספר", "design": [1080, 1920], "mode": "over", "grain": 0, "caption": {"max_chars": 28}},
+ "one-line": {"n": 5, "he": "משפט אחד", "design": [1080, 1920], "mode": "over", "grain": 4, "caption": {"max_chars": 50}},
+ "paper-frame": {"n": 6, "he": "מסגרת נייר", "design": [1080, 1920], "mode": "window", "window": [70, 300, 940, 1030], "focus": [0.5, 0.18], "grain": 4, "caption": {"max_chars": 44}},
+ "size-ladder": {"n": 7, "he": "סולם גדלים", "design": [1080, 1920], "mode": "over", "grain": 0, "caption": null},
+ "daily-book": {"n": 8, "he": "סרטון יומי לרוחב: אות ספר", "design": [1920, 1080], "mode": "over", "grain": 0, "caption": {"max_chars": 56}},
+ "daily-strip": {"n": 9, "he": "סרטון יומי לרוחב: רצועת נייר", "design": [1920, 1080], "mode": "window", "window": [0, 0, 1920, 840], "focus": [0.5, 0.375], "grain": 0, "caption": {"max_chars": 56}},
+ "daily-vertical": {"n": 10, "he": "סרטון יומי בגרסה אנכית", "design": [1080, 1920], "mode": "window", "window": [0, 330, 1080, 1080], "focus": [0.5, 0.5], "grain": 0, "caption": {"max_chars": 40}}
+}

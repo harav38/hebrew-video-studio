@@ -1,0 +1,45 @@
+{
+  "_הסבר": "המשימות המתוזמנות של סטודיו הווידאו. המתקין (שלב 11) רושם כל אחת בשם <site.task_prefix>-<name>, כבויה, כך: conhost.exe --headless cmd.exe /c \"<python> -I %USERPROFILE%\\.claude\\video-studio\\skills\\<skill>\\scripts\\<script> <args> >> <paths.state_dir>\\<log> 2>&1\", עם IgnoreNew ו-StartWhenAvailable. הסקריפט נקרא תמיד דרך הקישור הקבוע (video-studio), כי תיקיית הפלאגין עצמה משתנה בכל עדכון גרסה. skill ריק = video-pipeline. שמות קובצי הסקריפטים היסטוריים: halacha_auto.py הוא אפיק הסרטון היומי.",
+  "tasks": [
+    {
+      "name": "DailyClipAuto",
+      "skill": "video-pipeline",
+      "script": "halacha_auto.py",
+      "args": "--live",
+      "schedule": { "type": "minutes", "interval": 2 },
+      "log": "halacha-auto\\task-run.log",
+      "limit_hours": 2,
+      "description": "הסרטון היומי: קובץ חדש בתיקיית 1-מקור נערך אוטומטית (תמלול, תיקון, כתוביות, רינדור) ונשלח לאישור בקבוצה דרך הצד של השרת."
+    },
+    {
+      "name": "LectureAuto",
+      "skill": "video-pipeline",
+      "script": "lecture_auto.py",
+      "args": "",
+      "schedule": { "type": "minutes", "interval": 10 },
+      "log": "lecture-auto\\task-run.log",
+      "limit_hours": 3,
+      "description": "רילסים מתוך הקלטה ארוכה: הקלטה חדשה בתיקייה או ביוטיוב נבחרת, מופקת לרילסים ונשלחת לקבוצת ההעלאה."
+    },
+    {
+      "name": "ReelsLearn",
+      "skill": "video-pipeline",
+      "script": "reels_learn.py",
+      "args": "--propose",
+      "schedule": { "type": "weekly", "day": "Sunday", "time": "10:00" },
+      "log": "lecture-auto\\reels-learn-task.log",
+      "limit_hours": 1,
+      "description": "סיכום למידה שבועי של אפיק הרילסים: מסקנות מההערות והאישורים של הצוות נשלחות לקבוצה לאישור."
+    },
+    {
+      "name": "TranscribeInbox",
+      "skill": "video-pipeline",
+      "script": "transcribe_inbox.py",
+      "args": "",
+      "schedule": { "type": "minutes", "interval": 1 },
+      "log": "transcribe-inbox\\task-run.log",
+      "limit_hours": 5,
+      "description": "שליחה לתמלול: בקשה חדשה בתיקיית התמלול מתומללת, ושני קובצי וורד חוזרים לקבוצת התמלול."
+    }
+  ]
+}

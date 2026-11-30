@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="he" dir="rtl"><head><meta charset="utf-8">
+<!-- כרטיס מלא לגרסת "עצירות". card_shot.js ממלא: __FONTS__ ו-__DATA__ (קובץ js שמגדיר window.CARD = {top, kind, teaser, go, tab[], theme{}, bg}) -->
+<style>
+__FONTS__
+html,body{margin:0;width:1920px;height:1080px;overflow:hidden}
+#c{position:absolute;inset:0;font-family:UI;color:#fff;text-align:center}
+#glow{position:absolute;left:50%;top:50%;width:1500px;height:760px;transform:translate(-50%,-52%)}
+#tab{position:absolute;right:0;top:64px;font:42px UI;padding:12px 64px 16px 58px;white-space:nowrap;line-height:1.15;clip-path:polygon(0 0,100% 0,100% 100%,0 100%,30px 50%);box-shadow:0 10px 30px rgba(0,0,0,.35)}
+#tab i{display:inline-block;width:4px;height:46px;margin:0 20px;vertical-align:-9px;border-radius:2px}
+#box{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:1600px;display:flex;flex-direction:column;align-items:center}
+#top{display:flex;align-items:center;gap:26px;font:600 58px UI;letter-spacing:.5px}
+#top .p{display:flex;gap:12px}#top .p b{display:block;width:16px;height:52px;border-radius:5px}
+#main{font:700 168px UI;line-height:1.05;margin-top:34px;text-shadow:0 6px 40px rgba(0,0,0,.45);white-space:nowrap}
+#line{width:240px;height:5px;border-radius:3px;margin:44px 0 40px}
+#teaser{font:500 70px UI;line-height:1.3;max-width:1500px;text-shadow:0 4px 24px rgba(0,0,0,.5)}
+#go{margin-top:62px;font:500 44px UI;border:3px solid rgba(221,232,246,.55);border-radius:60px;padding:14px 56px 18px}
+</style></head><body>
+<div id="c">
+  <div id="glow"></div>
+  <div id="tab"></div>
+  <div id="box">
+    <div id="top"><span class="p"><b></b><b></b></span><span id="toptxt"></span></div>
+    <div id="main"></div>
+    <div id="line"></div>
+    <div id="teaser"></div>
+    <div id="go"></div>
+  </div>
+</div>
+<script src="__DATA__"></script>
+__EXTRA__
+<script>
+const C = window.CARD || {}, T = Object.assign({ dark: '#0E1A2B', accent: '#F2A33A', text: '#FFFFFF', soft: '#FFF4DC' }, C.theme || {});
+const rgba = (hex, a) => { const n = parseInt(hex.replace('#', ''), 16); return `rgba(${n >> 16 & 255},${n >> 8 & 255},${n & 255},${a})`; };
+const $ = id => document.getElementById(id);
+$('c').style.background = C.bg ? `linear-gradient(${rgba(T.dark, .30)},${rgba(T.dark, .46)}), url("${C.bg}") center/cover` : `radial-gradient(ellipse at 50% 40%, ${T.dark}, #05090f)`;
+$('glow').style.background = `radial-gradient(ellipse at center,${rgba(T.accent, .16)},${rgba(T.accent, 0)} 62%)`;
+const tab = C.tab || [];
+if (tab.length) {
+  const t = $('tab'); t.style.background = T.accent; t.style.color = T.dark;
+  const a = document.createElement('span'); a.style.fontWeight = 700; a.textContent = tab[0]; t.appendChild(a);
+  if (tab[1]) { const i = document.createElement('i'); i.style.background = T.dark; t.appendChild(i); const b = document.createElement('span'); b.style.fontWeight = 500; b.textContent = tab[1]; t.appendChild(b); }
+} else $('tab').style.display = 'none';
+$('top').style.color = T.accent; document.querySelectorAll('#top .p b').forEach(b => { b.style.background = T.accent; });
+$('toptxt').textContent = C.top || ''; if (!C.top) $('top').style.display = 'none';
+$('main').textContent = C.kind || '';
+$('line').style.background = T.accent;
+$('teaser').style.color = T.soft; $('teaser').textContent = C.teaser ? '"' + C.teaser + '"' : '';
+$('go').style.background = rgba(T.dark, .45); $('go').style.color = '#DDE8F6'; $('go').textContent = C.go || ''; if (!C.go) $('go').style.display = 'none';
+const m = $('main'); if (m.offsetWidth > 1560) m.style.fontSize = Math.floor(168 * 1560 / m.offsetWidth) + 'px';
+window.READY = Promise.all([...document.fonts].map(f => f.load().catch(() => { }))).then(() => document.fonts.ready).then(() => true);
+</script>
+</body></html>

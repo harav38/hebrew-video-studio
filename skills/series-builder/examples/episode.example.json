@@ -1,0 +1,65 @@
+{
+  "key": "ep1",
+  "name": "שם הפרק לדוגמה",
+  "number": 1,
+  "badge": "ראשון",
+  "badge_label": "פרק",
+  "badge_icon": false,
+  "out_name": "series-01-example-v1",
+
+  "cam1": "raw/cam1/CLIP_A001.MP4",
+  "cam2": "raw/cam2/CLIP_B001.MP4",
+  "cam2_off": 0.2963,
+  "front": "cam2",
+  "lapel": "raw/lapel/REC_A.WAV",
+  "lapel_zero": 2788.2681,
+  "transcript": "tr/REC_A.transcript.json",
+  "t0": 1.9,
+  "t1": 100.93,
+
+  "op": 4.2,
+  "angles": "auto",
+  "first": "F",
+  "open_front": 8.0,
+  "end_front": 7.0,
+  "f_min": 9.0,
+  "s_min": 4.5,
+  "s_max": 6.5,
+
+  "pmin": 1.0,
+  "k_after": 0.26,
+  "k_before": 0.34,
+  "drops": [[82.45, 95.5]],
+  "mute_captions": [],
+
+  "quotes": [
+    {
+      "anchor": "שלום וברכה לכולם",
+      "src": "מקור לדוגמה",
+      "lines": ["שלום וברכה לכולם,", "זו שורת ציטוט לדוגמה"],
+      "n": 3
+    }
+  ],
+  "keys": [
+    {
+      "anchor": "זה משפט מפתח לדוגמה",
+      "l1": "זה משפט מפתח",
+      "l2": "לדוגמה",
+      "l2_at": 3,
+      "hide": [0, 1, 2, 3],
+      "hold": 2.6
+    }
+  ],
+
+  "music": "music/calm-track.mp3",
+  "music_open": 0.5,
+  "music_under": 0.11,
+  "voice_delay_ms": 0,
+
+  "low": false,
+  "plain": false,
+  "fade_out": 0.7,
+  "out_w": 3840,
+  "out_h": 2160,
+  "gfx_scale": 2
+}

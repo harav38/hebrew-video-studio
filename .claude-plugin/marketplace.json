@@ -1,0 +1,12 @@
+{
+  "name": "hebrew-video-studio",
+  "description": "סטודיו לעריכת וידאו בעברית עם Claude",
+  "owner": { "name": "harav38" },
+  "plugins": [
+    {
+      "name": "hebrew-video-studio",
+      "source": "./",
+      "description": "סטודיו לעריכת וידאו בעברית עם Claude: תמלול, כתוביות, רילסים, מושן גרפיקס ואפקטים."
+    }
+  ]
+}

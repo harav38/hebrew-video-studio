@@ -1,0 +1,9 @@
+{
+  "name": "hebrew-video-studio",
+  "version": "1.0.0",
+  "description": "סטודיו לעריכת וידאו בעברית עם Claude: תמלול מקומי, תיקון תמלול, כתוביות, רילסים, יום צילום בשתי מצלמות, סדרות, מושן גרפיקס ואפקטים, בקרת איכות ולקחים מהשטח.",
+  "keywords": ["video", "hebrew", "reels", "captions", "motion-graphics", "ffmpeg", "whisper"],
+  "author": { "name": "harav38", "url": "https://github.com/harav38" },
+  "repository": "https://github.com/harav38/hebrew-video-studio",
+  "license": "MIT"
+}

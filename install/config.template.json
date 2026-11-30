@@ -1,0 +1,159 @@
+{
+  "_הסבר": "קובץ ההגדרות היחיד של סטודיו הווידאו. המתקין (שלב 8) מעתיק אותו ל-%USERPROFILE%\\.claude\\video-config\\config.json וממלאים בו את הערכים של הארגון. הוא יושב מחוץ לפלאגין, ולכן עדכון גרסה לא נוגע בו. אין כאן סודות: סודות יושבים בכספת, וכאן רק השם של כל סוד. ערך ריק = ברירת המחדל שבקוד (או שגיאה ברורה אם המפתח חובה). הסבר לכל מפתח: CONFIG-KEYS.md.",
+  "site": {
+    "name": "",
+    "speaker_name": "",
+    "speaker_short": "",
+    "speaker_title": "",
+    "speaker_name_words_en": [],
+    "task_prefix": "Video"
+  },
+  "paths": {
+    "drive_root": "G:\\האחסון שלי\\עריכות וידאו",
+    "project_dir": "",
+    "work_root": "",
+    "fonts_dir": "",
+    "tools_dir": "",
+    "state_dir": "",
+    "ascii_work_dir": "C:\\dev\\video-work",
+    "skills_dir": "",
+    "claude_work_dir": "",
+    "pyannote_python": "",
+    "drivefs_account_dir": "",
+    "lessons_shared_copy": "",
+    "modnet_model": ""
+  },
+  "drive_folders": {
+    "daily_clip": "",
+    "reel": "",
+    "long_recordings": "",
+    "events": "",
+    "shoot_day": "",
+    "transcribe_inbox": "",
+    "music": ""
+  },
+  "drive_ids": {
+    "root": "",
+    "daily_clip": "",
+    "reel": "",
+    "long_recordings": "",
+    "events": "",
+    "shoot_day": "",
+    "transcribe_inbox": "",
+    "music": ""
+  },
+  "whatsapp": {
+    "waha_base_url": "",
+    "session_send": "",
+    "session_read": "",
+    "groups": {
+      "daily_clip_upload": "",
+      "reels_upload": "",
+      "transcribe": ""
+    },
+    "forbidden_groups": {},
+    "ignore_senders": []
+  },
+  "n8n": {
+    "base_url": "",
+    "webhooks": {
+      "daily_clip_ready": "",
+      "daily_clip_status": "",
+      "reels_ready": "",
+      "reels_queue": "",
+      "system_message": ""
+    },
+    "headers": {
+      "daily_clip": "X-Halacha-Key",
+      "reels": "X-Reels-Key"
+    }
+  },
+  "server": {
+    "ssh_alias": "",
+    "files_dir": "",
+    "public_files_base_url": ""
+  },
+  "downloads": {
+    "insecure_ssl": false
+  },
+  "youtube": {
+    "channel_id": "",
+    "channel_url": ""
+  },
+  "asr": {
+    "model": "ivrit-ai/whisper-large-v3-turbo-ct2",
+    "base_prompt": "",
+    "vocab_extra": []
+  },
+  "claude": {
+    "model": "opus"
+  },
+  "content": {
+    "daily_clip_desc": "",
+    "long_desc": "",
+    "long_context": "",
+    "figures_extra": [],
+    "hot_terms": [],
+    "sensitive_policy": "",
+    "refine_phrase": ""
+  },
+  "daily_clip": {
+    "live_from_date": "",
+    "fix_queue": true,
+    "flood_max_per_day": 2
+  },
+  "radio": {
+    "photo": "",
+    "logo": "",
+    "station": "",
+    "program": "",
+    "programs": [],
+    "title_markers": [],
+    "live_text": "מתוך השידור",
+    "footer_name": "",
+    "footer_right": "",
+    "extract_audio_script": ""
+  },
+  "captions": {
+    "question_label": "שאלה",
+    "question_accent": "E6E1D6"
+  },
+  "overlay": {
+    "node_exe": "",
+    "chrome_exe": "",
+    "puppeteer_dir": ""
+  },
+  "shabbat": {
+    "geonameid": 281184
+  },
+  "shoot_day": {
+    "work_dir": "",
+    "render_dir": "",
+    "lut_dir": "",
+    "out_dir": "",
+    "reels_config": "",
+    "label": "יום צילום",
+    "send_max_mb": 58
+  },
+  "secrets": {
+    "provider": "bitwarden",
+    "local_cache_dir": "%USERPROFILE%\\.claude-secrets",
+    "bws_exe": "",
+    "vault_token_file": "vault-token.txt",
+    "reels_local_file": "reels-webhook.json",
+    "names": {
+      "waha_api_key_admin": "",
+      "n8n_api_key": "",
+      "ssh_passphrase": "",
+      "waha_api_key_send": "",
+      "waha_api_key_read": "",
+      "n8n_webhook_token": "",
+      "huggingface_token": "",
+      "daily_clip_webhook_key": "",
+      "daily_clip_webhook_url": "",
+      "daily_clip_status_url": "",
+      "reels_webhook_key": "",
+      "reels_webhook_url": ""
+    }
+  }
+}

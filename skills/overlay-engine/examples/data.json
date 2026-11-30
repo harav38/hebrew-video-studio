@@ -1,0 +1,115 @@
+{
+ "_comment": "עשר דוגמאות, אחת לכל סצנה, על התמלול המומצא שב-transcript.json. כל הטקסטים מומצאים. זמן יכול להיות מספר (שניות מתחילת הקטע) או עוגן למילה: {\"at\": \"המילה\", \"nth\": 0, \"offset\": 0, \"edge\": \"start|end\", \"prefix\": false}. nth סופר מופעים: ב-start/end מתחילת התמלול, ובתוך params מתחילת הקטע.",
+
+ "book-page": {
+  "scene": "book-page",
+  "start": {"at": "כתוב", "offset": -0.3},
+  "end": {"at": "משפחות", "edge": "end", "offset": 0.4},
+  "params": {
+   "header_right": "שיחה שבועית",
+   "header_left": "פרק ראשון",
+   "verse": {
+    "source": "תהילים קלג, א",
+    "words": [["הִנֵּה", {"at": "הנה"}], ["מַה", {"at": "מה"}], ["טּוֹב", {"at": "טוב"}], ["וּמַה", {"at": "ומה"}], ["נָּעִים", {"at": "נעים"}],
+              ["שֶׁבֶת", {"at": "שבת"}], ["אַחִים", {"at": "אחים"}], ["גַּם", {"at": "גם"}], ["יָחַד", {"at": "יחד"}]],
+    "break_after": [5],
+    "out": {"at": "יחד", "edge": "end", "offset": 0.5}
+   }
+  }
+ },
+
+ "newspaper": {
+  "scene": "newspaper",
+  "start": 0,
+  "end": {"at": "כתוב", "offset": -0.2},
+  "params": {"kicker": "שיחה שבועית", "title_lines": ["כוחה של", "קהילה"], "title_in": 0.25, "title_out": 3.6}
+ },
+
+ "poster": {
+  "scene": "poster",
+  "start": {"at": "מה", "nth": 1, "offset": -0.3},
+  "end": {"at": "לזה", "edge": "end", "offset": 0.6},
+  "params": {"big": {"text": "דבר אחד\nקטן", "s": {"at": "דבר"}, "e": {"at": "אנשים", "offset": -0.1}}}
+ },
+
+ "documentary": {
+  "scene": "documentary",
+  "start": {"at": "לפני", "offset": -0.3},
+  "end": {"at": "מה", "nth": 1, "offset": -0.2},
+  "params": {
+   "name": "שם הדובר",
+   "role": "תפקיד הדובר",
+   "name_in": 0.3,
+   "name_out": 3.4,
+   "number": {"value": "1,500", "caption": "משפחות · היום", "in": {"at": "אלף"}, "out": {"at": "הן", "offset": -0.25}},
+   "list": [["מהצפון", {"at": "מהצפון"}], ["מהדרום", {"at": "מהדרום"}], ["מהמרכז", {"at": "מהמרכז"}]],
+   "list_out": {"at": "מהמרכז", "edge": "end", "offset": 0.4}
+  }
+ },
+
+ "one-line": {
+  "scene": "one-line",
+  "start": {"at": "מה", "nth": 1, "offset": -0.3},
+  "end": {"at": "לזה", "edge": "end", "offset": 0.6},
+  "params": {
+   "key": {
+    "lines": [["אנשים התחילו", {"at": "אנשים"}], ["להקשיב", {"at": "להקשיב"}], ["זה לזה", {"at": "זה"}]],
+    "out": {"at": "לזה", "edge": "end", "offset": 0.45}
+   }
+  }
+ },
+
+ "paper-frame": {
+  "scene": "paper-frame",
+  "start": {"at": "לפני", "offset": -0.3},
+  "end": {"at": "מאות", "edge": "end", "offset": 0.4},
+  "params": {"header_right": "שיחה שבועית", "header_left": "שם הדובר", "footer": "פרק ראשון"}
+ },
+
+ "size-ladder": {
+  "scene": "size-ladder",
+  "start": {"at": "לפני", "offset": -0.3},
+  "end": {"at": "אנשים", "offset": -0.2},
+  "params": {
+   "blocks": [
+    {"e": {"at": "היום"}, "lines": [
+      {"text": "לפני שלושים שנה", "size": 68, "s": {"at": "לפני"}},
+      {"text": "עשרים", "size": 210, "bold": true, "s": {"at": "עשרים"}},
+      {"text": "משפחות", "size": 84, "s": {"at": "משפחות"}}]},
+    {"e": {"at": "הן"}, "lines": [
+      {"text": "היום יש כאן", "size": 68, "s": {"at": "היום"}},
+      {"text": "אלף וחמש מאות", "size": 170, "bold": true, "s": {"at": "אלף"}}]},
+    {"e": {"at": "מה"}, "lines": [
+      {"text": "הן הגיעו", "size": 68, "s": {"at": "הן"}},
+      {"text": "מהצפון", "size": 150, "bold": true, "s": {"at": "מהצפון"}},
+      {"text": "מהדרום, מהמרכז", "size": 96, "s": {"at": "מהדרום"}}]},
+    {"e": {"at": "דבר"}, "lines": [
+      {"text": "מה השתנה?", "size": 230, "bold": true, "s": {"at": "מה"}}]},
+    {"e": {"at": "קטן", "edge": "end", "offset": 0.5}, "lines": [
+      {"text": "דבר אחד", "size": 96, "s": {"at": "דבר"}},
+      {"text": "קטן", "size": 230, "bold": true, "s": {"at": "קטן"}}]}
+   ]
+  }
+ },
+
+ "daily-book": {
+  "scene": "daily-book",
+  "start": 0,
+  "end": {"at": "יחד", "edge": "end", "offset": 0.4},
+  "params": {"series": "הסרטון היומי", "date": "א׳ בניסן תשפ״ו", "tag_in": 0.2, "tag_out": 6.5}
+ },
+
+ "daily-strip": {
+  "scene": "daily-strip",
+  "start": {"at": "לפני", "offset": -0.3},
+  "end": {"at": "מהמרכז", "edge": "end", "offset": 0.4},
+  "params": {"series": "הסרטון היומי", "date": "א׳ בניסן תשפ״ו"}
+ },
+
+ "daily-vertical": {
+  "scene": "daily-vertical",
+  "start": {"at": "מה", "nth": 1, "offset": -0.3},
+  "end": {"at": "לזה", "edge": "end", "offset": 0.6},
+  "params": {"title": "כוחה של קהילה", "series": "הסרטון היומי", "date": "א׳ בניסן תשפ״ו"}
+ }
+}

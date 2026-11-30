@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<!-- הבמה של מנוע שכבות הגרפיקה. הדף שקוף; cap.js מזריק לפני הטעינה את window.SCENE (מתוך scene.json)
+     ואת window.FONT_CSS (הגדרות @font-face לקובצי הפונט שנמצאו), ואז קורא ל-window.R(t) לכל פריים. -->
+<style>
+:root{font-synthesis:none;--white:#F6F1E7;--ink:#1E1913;--paper:#ECE6D8;--dark:#12100D}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:transparent;overflow:hidden}
+#root{position:absolute;left:0;top:0;transform-origin:0 0;overflow:hidden;direction:rtl;color:var(--white)}
+#root *{position:absolute}
+.sh{text-shadow:0 2px 4px rgba(0,0,0,.75),0 0 20px rgba(0,0,0,.7),0 0 60px rgba(0,0,0,.5)}
+.bal{text-wrap:balance}
+#root .st,#root span.w{position:static}
+#root span.w{display:inline}
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script src="scenes.js"></script>
+</body>
+</html>

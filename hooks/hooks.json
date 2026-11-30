@@ -1,0 +1,16 @@
+{
+  "description": "מרענן בכל פתיחת סשן את הקישור הקבוע %USERPROFILE%\\.claude\\video-studio, כך שיצביע תמיד לגרסה הנוכחית של הפלאגין. משימות מתוזמנות וסקריפטים חיצוניים פונים רק לנתיב הזה.",
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell -NoProfile -NonInteractive -ExecutionPolicy Bypass -File \"${CLAUDE_PLUGIN_ROOT}/hooks/link-root.ps1\"",
+            "timeout": 15
+          }
+        ]
+      }
+    ]
+  }
+}

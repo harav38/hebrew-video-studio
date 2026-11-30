@@ -1,0 +1,75 @@
+{
+  "common": {
+    "music": "music/calm-track.mp3",
+    "music_under": 0.11,
+    "voice_delay_ms": 0
+  },
+  "reel_common": {
+    "music": "music/uplifting-track.mp3",
+    "music_under": 0.16,
+    "style": "A"
+  },
+  "episodes": [
+    {
+      "key": "ep1",
+      "format": "wide",
+      "name": "שם הפרק הראשון",
+      "number": 1,
+      "badge": "ראשון",
+      "out_name": "series-01-first-episode-v1",
+      "start": 2.0,
+      "end": 103.0,
+      "fixes": [
+        "מילה שגויא => מילה שגויה",
+        "שלום וברכא => שלום וברכה"
+      ],
+      "drops": [[82.45, 95.5]],
+      "quotes": [
+        { "anchor": "שלום וברכה לכולם", "src": "מקור לדוגמה", "lines": ["שלום וברכה לכולם,", "זו שורת ציטוט לדוגמה"], "n": 3 }
+      ],
+      "keys": [
+        { "anchor": "זה משפט מפתח לדוגמה", "l1": "זה משפט מפתח", "l2": "לדוגמה", "l2_at": 3, "hide": [0, 1, 2, 3], "hold": 2.6 }
+      ]
+    },
+    {
+      "key": "ep2",
+      "format": "wide",
+      "name": "פרק בהעמדה אחרת",
+      "number": 2,
+      "badge": "שני",
+      "low": true,
+      "start": 3.5,
+      "end": 143.6,
+      "fixes": [],
+      "keys": [
+        { "anchor": "עוד משפט חזק באמצע", "l1": "עוד משפט", "l2": "חזק באמצע", "l2_at": 2, "hide": [0, 1, 2, 3] }
+      ]
+    },
+    {
+      "key": "special",
+      "format": "wide",
+      "name": "סרטון רגשי מחוץ לסדרה",
+      "plain": true,
+      "pmin": 9.0,
+      "music_under": 0.07,
+      "start": 1.0,
+      "end": 110.0,
+      "mute_captions": [[92.4, 95.95]],
+      "fixes": []
+    },
+    {
+      "key": "reel1",
+      "format": "reel",
+      "name": "כותרת הרילס",
+      "title": ["כותרת", "הרילס לדוגמה"],
+      "out_name": "reel-01-example-v1",
+      "start": 7.0,
+      "end": 84.0,
+      "first": "F",
+      "fixes": [],
+      "keys": [
+        { "anchor": "משפט קצר וחזק", "l1": "משפט קצר", "l2": "וחזק", "l2_at": 2, "hide": [0, 1, 2], "hold": 2.4 }
+      ]
+    }
+  ]
+}

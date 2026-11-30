@@ -1,0 +1,44 @@
+{
+  "series": "שם הסדרה",
+  "tag": "כותרת משנה לדוגמה",
+  "badge_label": "פרק",
+  "fps": 25,
+  "front": "cam2",
+  "lut": "lut.cube",
+  "theme": { "dark": "#0E1A2B", "accent": "#F2A33A", "text": "#FFFFFF", "soft": "#FFE7B3" },
+  "fonts": {
+    "UI": [["IBMPlexSansHebrew-Regular.ttf", "400"], ["IBMPlexSansHebrew-Medium.ttf", "500"], ["IBMPlexSansHebrew-SemiBold.ttf", "600"], ["IBMPlexSansHebrew-Bold.ttf", "700"]],
+    "Cap": [["Karantina-Bold.ttf", "700"]]
+  },
+  "intro": { "total": 5, "tab": ["מודגש", "טקסט רגיל"] },
+  "crops": {
+    "F": [[3456, 1944, 192, 60], [3200, 1800, 320, 100]],
+    "S": [[3072, 1728, 700, 140], [2816, 1584, 880, 190]]
+  },
+  "side_edge": { "rows": [230, 420], "bright": 205, "dark": 185, "x_range": [100, 1100], "safe": 96, "keep": "right" },
+  "lapel": [
+    { "file": "raw/lapel/REC_A.WAV", "base": 0.0, "transcript": "tr/REC_A.transcript.json" },
+    { "file": "raw/lapel/REC_B.WAV", "base": 3600.23, "transcript": "tr/REC_B.transcript.json" }
+  ],
+  "lapel_zero_clock": 42000.0,
+  "episodes": [
+    { "key": "ep1", "cam1": "raw/cam1/CLIP_A001.MP4", "cam2": "raw/cam2/CLIP_B001.MP4" },
+    { "key": "ep2", "cam1": "raw/cam1/CLIP_A002.MP4", "cam2": "raw/cam2/CLIP_B002.MP4" },
+    { "key": "reel1", "cam1": "raw/cam1/CLIP_A010.MP4", "cam2": "raw/cam2/CLIP_B010.MP4" }
+  ],
+  "defaults": {
+    "music": "music/calm-track.mp3",
+    "music_open": 0.5,
+    "music_under": 0.11,
+    "voice_delay_ms": 0
+  },
+  "stops": {
+    "top": "עוצרים רגע",
+    "go": "ממשיכים כשמוכנים",
+    "tab": [],
+    "suffix": "-stops",
+    "card_sec": 5.5,
+    "music_vol": 0.75
+  },
+  "hd_target_mb": 58
+}

@@ -1,0 +1,16 @@
+{
+  "fps": 30,
+  "out_w": 1920,
+  "out_h": 1080,
+  "zoom": 1.06,
+  "dissolve_frames": 8,
+  "tonemap": "hlg",
+  "out": "joined-v1",
+  "lufs": -14,
+  "crf": 14,
+  "segs": [
+    { "file": "src/take_a.mov", "from": 18, "to": 839, "shift": [-30, -24] },
+    { "file": "src/take_b.mov", "from": 1009, "to": 1284, "shift": [30, 24] },
+    { "file": "src/take_a.mov", "from": 858, "to": 2100, "shift": [-30, -24] }
+  ]
+}
